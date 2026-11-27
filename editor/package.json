@@ -1,0 +1,28 @@
+{
+  "name": "blyx-segment-distance-sq",
+  "displayName": "Segment Distance Sq for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Return squared Euclidean distance from a point to a closed segment, including the zero-length case.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/segment_distance_sq.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-segment-distance-sq.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

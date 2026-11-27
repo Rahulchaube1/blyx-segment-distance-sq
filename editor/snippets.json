@@ -1,0 +1,12 @@
+{
+  "segment_distance_sq": {
+    "prefix": "segment_distance_sq",
+    "body": "segment_distance_sq(${1:px}, ${2:py}, ${3:ax}, ${4:ay}, ${5:bx}, ${6:by})",
+    "description": "Segment Distance Sq \u00b7 Return squared Euclidean distance from a point to a closed segment, including the zero-length case."
+  },
+  "Import segment_distance_sq": {
+    "prefix": "use_segment_distance_sq",
+    "body": "use vendor::segment_distance_sq::segment_distance_sq;",
+    "description": "Import the installed Segment Distance Sq module"
+  }
+}
