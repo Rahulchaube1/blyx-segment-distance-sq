@@ -6,6 +6,9 @@ Return squared Euclidean distance from a point to a closed segment, including th
 
 Geometry, maps and layout · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-segment-distance-sq](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-segment-distance-sq.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-segment-distance-sq)
+
 ## Function
 
 ```blyx
